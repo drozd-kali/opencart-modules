@@ -1,0 +1,3 @@
+*.xml -text
+*.zip binary
+*.png binary
